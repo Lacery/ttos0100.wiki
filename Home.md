@@ -7,6 +7,6 @@ Helvetin hienoa tekstiä
 
 #Ja mitähän sää vielä haluat
 
-* [Linkki vaatimusmäärittelyyn](Vaatimusmaarittely)
+* [Vaatimusmäärittely](Vaatimusmaarittely)
 * [Linkki ei-mihinkään](Joku_sivu)
 * [Markdown language](https://guides.github.com/features/mastering-markdown/)
