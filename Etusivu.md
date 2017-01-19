@@ -6,5 +6,4 @@
 
 #Ja mitähän sää vielä haluat
 
-*![Linkki jonnekkin](www.facebook.com)
-*Jotainjotain
+![Linkki jonnekkin jota ei ole olemassakaan](Joku_sivu)
