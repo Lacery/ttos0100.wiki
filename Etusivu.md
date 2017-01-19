@@ -6,4 +6,4 @@
 
 #Ja mitähän sää vielä haluat
 
-![Linkki jonnekkin jota ei ole olemassakaan](Joku_sivu)
+* [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
