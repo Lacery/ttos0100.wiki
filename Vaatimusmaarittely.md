@@ -41,10 +41,15 @@
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 ###Sidosryhmät
 ####Opiskelija
+Opiskelija joka tekee opinnäytetyötä
 ####Ohjaava opettaja 1
+Pääasiallinen ohjaava opettaja, joka käyttää työn ohjaukseen ~18h
 ####Ohjaava opettaja 2
+Toinen ohjaava opettaja, joka käyttää työn ohjaukseen ~2h
 ####Koulutusalavastaava
+Koulutusalan johtaja, joka määrää ohjaavat opettajat
 ####Vertaisopiskelija/vertaisarvioija
+Opiskelijan vertainen, joka arvioi opinnäytetyön vertaisarviointina.
 
 ###Profiilikuvaukset
 ####Karo Saharinen: 
