@@ -52,9 +52,10 @@ Koulutusalan johtaja, joka määrää ohjaavat opettajat
 Opiskelijan vertainen, joka arvioi opinnäytetyön vertaisarviointina.
 
 ###Profiilikuvaukset
+####Ville Halminen:
+Opiskelija, 23v, tekee opinnäytetyön
 ####Karo Saharinen: 
 Koulutusalavastaava, 35v, tietotekniikkainsinööri
-
 
 
 
