@@ -23,16 +23,14 @@
 
 
 ### Palvelukuvaus
-
+Palvelu on opinnäytetyön arviointiprosessi, joka nykyisellään on valmiusmäärittelyn tilaajan (Karo Saharinen) mielestä liian monimutkainen.
 
 
 ### Vaatimusmäärittelytyön tilaaja
-
+Karo Saharinen, JAMK:in IT-Instituutin Kyberturvallisuusalan koulutusalavastaava
 
 
 ### Vaatimusmäärittelyn toimittaja
-
-
 
 ## Asiakastarina
 
