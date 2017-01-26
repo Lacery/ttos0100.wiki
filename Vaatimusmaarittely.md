@@ -53,7 +53,11 @@ Opiskelijan vertainen, joka arvioi opinnäytetyön vertaisarviointina.
 ####Ville Halminen:
 Opiskelija, 23v, tekee opinnäytetyön ja on kiinnostunut tekemään opinnäytetyön arviointiprosessista mahdollisimman yksinkertaisen itselleen.
 ####Karo Saharinen: 
-Koulutusalavastaava, 35v, tietotekniikkainsinööri. Ajattelee koulun etua eli tahtoo saada mahdollisimman monet opiskelijat valmistumaan ajallaan ja kunnialla.
+Koulutusalavastaava, ~35v, tietotekniikkainsinööri. Ajattelee koulun etua eli tahtoo saada mahdollisimman monet opiskelijat valmistumaan ajallaan ja kunnialla.
+####Oskari Laulainen:
+Vertaisarvioija, 23v, arvioi Villen tekemän opinnäytetyön. Todennäköisesti ja toivottavasti on oikeasti kiinnostunut opinnäytetyön sisällöstä, mutta haluaa myöskin oman arviointiurakkansa mahdollisimman helpoksi.
+####Ari Rantala:
+Ohjaava opettaja 1, ~45v, lehtori IT-Instituutissa. Opettaa eri ohjelmointikieliä ja -proseduureja ja on varmasti kiinnostunut auttamaan Villeä tekemään mahdollisimman hyvän opinnäytetyön.
 
 
 
