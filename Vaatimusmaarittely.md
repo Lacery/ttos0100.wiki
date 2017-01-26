@@ -40,11 +40,15 @@
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 ###Sidosryhmät
-
+####Opiskelija
+####Ohjaava opettaja 1
+####Ohjaava opettaja 2
+####Koulutusalavastaava
+####Vertaisopiskelija/vertaisarvioija
 
 ###Profiilikuvaukset
-####Asiakas Karo Saharinen: 
-Koulutusalavastaava - 35v, tietotekniikkainsinööri
+####Karo Saharinen: 
+Koulutusalavastaava, 35v, tietotekniikkainsinööri
 
 
 
