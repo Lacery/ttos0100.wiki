@@ -5,6 +5,9 @@
 
 * [Asiakastarina]()
 * [Sidosryhmät ja profiilikuvaukset]()
+###Profiilikuvaukset
+####Asiakas Karo Saharinen: 
+Koulutusalavastaava - 35v, tietotekniikkainsinööri
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
