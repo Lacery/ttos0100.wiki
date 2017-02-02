@@ -8,5 +8,6 @@ Helvetin hienoa tekstiä
 #Ja mitähän sää vielä haluat
 
 * [Vaatimusmäärittely](Vaatimusmaarittely)
-* [Linkki ei-mihinkään](Joku_sivu)
+* [Karo Saharisen arviointityökalun esimerkki](http://student.labranet.jamk.fi/~sahka/ont/feedback_generator_amk.php)
+* [JAMK:in ohjeet opinnäytetyöhön](http://oppimateriaalit.jamk.fi/raportointiohje/)
 * [Markdown language](https://guides.github.com/features/mastering-markdown/)
