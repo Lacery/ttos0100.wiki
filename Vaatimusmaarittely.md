@@ -58,6 +58,8 @@ Koulutusalavastaava, ~35v, tietotekniikkainsinööri. Ajattelee koulun etua eli 
 Vertaisarvioija, 23v, arvioi Villen tekemän opinnäytetyön. Todennäköisesti ja toivottavasti on oikeasti kiinnostunut opinnäytetyön sisällöstä, mutta haluaa myöskin oman arviointiurakkansa mahdollisimman helpoksi.
 ####Ari Rantala:
 Ohjaava opettaja 1, ~45v, lehtori IT-Instituutissa. Opettaa eri ohjelmointikieliä ja -proseduureja ja on varmasti kiinnostunut auttamaan Villeä tekemään mahdollisimman hyvän opinnäytetyön.
+####Matti Mieskolainen
+Ohjaava opettaja 2, ~50v, lehtori IT-Instituutissa. Tarjoaa opinnäytetyön tekoon 2h edestä tukea ja apua sekä osallistuu työn arviointiin.
 
 
 
@@ -66,7 +68,7 @@ Ohjaava opettaja 1, ~45v, lehtori IT-Instituutissa. Opettaa eri ohjelmointikieli
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![](http://i.imgur.com/6IOPWgS.png)
 
 ## Asiakaspolku (Customer Journey)
 
