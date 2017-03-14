@@ -72,14 +72,14 @@ Minä itse, Ville Halminen
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
+| NFR01| Kielenä suomi, englanti, ruotsi | 
+| NFR02| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| NFR03| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| NFR04| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| NFR05| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+NFR = Non-Functional Requirements
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
