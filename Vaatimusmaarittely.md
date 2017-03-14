@@ -70,8 +70,6 @@ Minä itse, Ville Halminen
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 
-
-
 | Id | Vaatimuksen kuvaus |  
 |:-:|:-:|:-:|:-:|
 | FR01| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
@@ -84,6 +82,10 @@ Minä itse, Ville Halminen
 | FR08| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
 | FR09| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | FR10| Vaatimus? | Mikä osa-alue | Kuka vastaa |   
+
+FR = Functional Requirements 
+| Id | Vaatimuksen kuvaus |  
+|:-:|:-:|:-:|:-:|  
 | NFR01| Kielenä suomi, englanti, ruotsi | 
 | NFR02| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | NFR03| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
@@ -93,8 +95,7 @@ Minä itse, Ville Halminen
 | NFSR02| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | NFPR01| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | NFPR02| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-FR = Functional Requirements  
+ 
 NFR = Non-Functional Requirements  
 NFSR = Non-Functional Security Requirements  
 NFPR = Non-Functional Performance Requirements
