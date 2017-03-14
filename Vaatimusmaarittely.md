@@ -31,6 +31,7 @@ Karo Saharinen, JAMK:in IT-Instituutin Kyberturvallisuusalan koulutusalavastaava
 
 
 ### Vaatimusmäärittelyn toimittaja
+Minä itse, Ville Halminen
 
 ## Asiakastarina
 
