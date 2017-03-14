@@ -83,7 +83,7 @@ Minä itse, Ville Halminen
 | FR09| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | FR10| Vaatimus? | Mikä osa-alue | Kuka vastaa |   
 
-FR = Functional Requirements 
+FR = Functional Requirements  
 | Id | Vaatimuksen kuvaus |  
 |:-:|:-:|:-:|:-:|  
 | NFR01| Kielenä suomi, englanti, ruotsi | 
