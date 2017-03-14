@@ -89,8 +89,15 @@ Minä itse, Ville Halminen
 | NFR03| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | NFR04| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | NFR05| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| NFSR01| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| NFSR02| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| NFPR01| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| NFPR02| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+
 FR = Functional Requirements  
 NFR = Non-Functional Requirements  
+NFSR = Non-Functional Security Requirements
+NFPR = Non-Functional Performance Requirements
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
