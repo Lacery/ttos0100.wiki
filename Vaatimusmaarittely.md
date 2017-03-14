@@ -72,7 +72,9 @@ Minä itse, Ville Halminen
 
 
 
-| Id | Vaatimuksen kuvaus |
+| Id | Vaatimuksen kuvaus |  
+FR = Functional Requirements  
+NFR = Non-Functional Requirements  
 |:-:|:-:|:-:|:-:|
 | FR01| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
 | FR02| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
@@ -89,9 +91,6 @@ Minä itse, Ville Halminen
 | NFR03| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | NFR04| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | NFR05| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-FR = Functional Requirements  
-NFR = Non-Functional Requirements  
-
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
