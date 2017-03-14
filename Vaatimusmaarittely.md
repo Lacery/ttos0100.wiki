@@ -47,21 +47,9 @@ Minä itse, Ville Halminen
 ####Ohjaava opettaja 2
 [Matti Melkeinhyvä](https://github.com/Lacery/ttos0100/wiki/Profiili-4)
 ####Koulutusalavastaava
-Koulutusalan johtaja, joka määrää ohjaavat opettajat
+[Karo Saharinen](https://github.com/Lacery/ttos0100/wiki/Profiili-5)
 ####Vertaisopiskelija/vertaisarvioija
-Opiskelijan vertainen, joka arvioi opinnäytetyön vertaisarviointina.
-
-###Profiilikuvaukset
-####Ville Halminen:
-Opiskelija, 23v, tekee opinnäytetyön ja on kiinnostunut tekemään opinnäytetyön arviointiprosessista mahdollisimman yksinkertaisen itselleen.
-####Karo Saharinen: 
-Koulutusalavastaava, ~35v, tietotekniikkainsinööri. Ajattelee koulun etua eli tahtoo saada mahdollisimman monet opiskelijat valmistumaan ajallaan ja kunnialla.
-####Oskari Laulainen:
-Vertaisarvioija, 23v, arvioi Villen tekemän opinnäytetyön. Todennäköisesti ja toivottavasti on oikeasti kiinnostunut opinnäytetyön sisällöstä, mutta haluaa myöskin oman arviointiurakkansa mahdollisimman helpoksi.
-####Ari Rantala:
-Ohjaava opettaja 1, ~45v, lehtori IT-Instituutissa. Opettaa eri ohjelmointikieliä ja -proseduureja ja on varmasti kiinnostunut auttamaan Villeä tekemään mahdollisimman hyvän opinnäytetyön.
-####Matti Mieskolainen
-Ohjaava opettaja 2, ~50v, lehtori IT-Instituutissa. Tarjoaa opinnäytetyön tekoon 2h edestä tukea ja apua sekä osallistuu työn arviointiin.
+[Ville Vertaisarvioija](https://github.com/Lacery/ttos0100/wiki/Profiili-6)
 
 
 
