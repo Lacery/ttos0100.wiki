@@ -40,7 +40,7 @@ Minä itse, Ville Halminen
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 ###Sidosryhmät
 ####Opiskelijat, jotka tekevät opinnäytetyötä
-![Onni Opiskelija][Profiili 1]
+![Profiili 1][Onni Opiskelija]
 ####Ohjaava opettaja 1
 Pääasiallinen ohjaava opettaja, joka käyttää työn ohjaukseen ~18h
 ####Ohjaava opettaja 2
