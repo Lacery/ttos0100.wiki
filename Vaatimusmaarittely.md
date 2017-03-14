@@ -43,9 +43,9 @@ Minä itse, Ville Halminen
 [Onni Opiskelija](https://github.com/Lacery/ttos0100/wiki/Profiili-1)  
 [Tuure Toistaitoinen](https://github.com/Lacery/ttos0100/wiki/Profiili-2)
 ####Ohjaava opettaja 1
-Pääasiallinen ohjaava opettaja, joka käyttää työn ohjaukseen ~18h
+[Pasi Parasopettaja](https://github.com/Lacery/ttos0100/wiki/Profiili-3)
 ####Ohjaava opettaja 2
-Toinen ohjaava opettaja, joka käyttää työn ohjaukseen ~2h
+[Matti Melkeinhyvä](https://github.com/Lacery/ttos0100/wiki/Profiili-4)
 ####Koulutusalavastaava
 Koulutusalan johtaja, joka määrää ohjaavat opettajat
 ####Vertaisopiskelija/vertaisarvioija
