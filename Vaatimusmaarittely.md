@@ -41,6 +41,7 @@ Minä itse, Ville Halminen
 ###Sidosryhmät
 ####Opiskelijat, jotka tekevät opinnäytetyötä
 [Onni Opiskelija](https://github.com/Lacery/ttos0100/wiki/Profiili-1)
+[Tuure Toistaitoinen](https://github.com/Lacery/ttos0100/wiki/Profiili-2)
 ####Ohjaava opettaja 1
 Pääasiallinen ohjaava opettaja, joka käyttää työn ohjaukseen ~18h
 ####Ohjaava opettaja 2
