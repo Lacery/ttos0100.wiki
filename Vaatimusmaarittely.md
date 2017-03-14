@@ -96,7 +96,7 @@ Minä itse, Ville Halminen
 
 FR = Functional Requirements  
 NFR = Non-Functional Requirements  
-NFSR = Non-Functional Security Requirements
+NFSR = Non-Functional Security Requirements  
 NFPR = Non-Functional Performance Requirements
 
 
