@@ -71,7 +71,7 @@ Minä itse, Ville Halminen
 
 
 | Id | Vaatimuksen kuvaus |  
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|  
 | FR01| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
 | FR02| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
 | FR03| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
@@ -80,7 +80,7 @@ Minä itse, Ville Halminen
 | FR06| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
 | FR07| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
 | FR08| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
-| FR09| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| FR09| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
 | FR10| Vaatimus? | Mikä osa-alue | Kuka vastaa |   
 
 FR = Functional Requirements  
