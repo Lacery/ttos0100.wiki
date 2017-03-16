@@ -70,18 +70,18 @@ Minä itse, Ville Halminen
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 
-| Id | Vaatimuksen kuvaus |  |  |  
+| Id | Vaatimuksen kuvaus | 
 |:-:|:-:|:-:|:-:|  
-| FR01| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
-| FR02| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
-| FR03| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
-| FR04| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
-| FR05| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
-| FR06| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
-| FR07| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
-| FR08| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
-| FR09| Vaatimus? | Mikä osa-alue | Kuka vastaa |  
-| FR10| Vaatimus? | Mikä osa-alue | Kuka vastaa |   
+| FR01| Tietokannan pitää päivittyä reaaliaikaisesti |   
+| FR02| Palvelun pitää pystyä isännöimään vähintään 500:a henkilöä kerralla |  
+| FR03| Vaatimus? |    
+| FR04| Vaatimus? |  
+| FR05| Vaatimus? |  
+| FR06| Vaatimus? |  
+| FR07| Vaatimus? |  
+| FR08| Vaatimus? |  
+| FR09| Vaatimus? |  
+| FR10| Vaatimus? |  
 
 FR = Functional Requirements  
   
