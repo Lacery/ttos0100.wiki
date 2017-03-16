@@ -63,7 +63,7 @@ Minä itse, Ville Halminen
 
 
 
-![](http://i.imgur.com/H2sV5jd.png)
+![](http://i.imgur.com/h7xw1qc.png)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
