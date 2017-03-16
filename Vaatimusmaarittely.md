@@ -72,14 +72,14 @@ Minä itse, Ville Halminen
 
 | Id | Vaatimuksen kuvaus |  
 |:-:|:-:|   
-| FR01|  |   
-| FR02| Palvelun pitää pystyä isännöimään vähintään 500:a henkilöä kerralla |  
-| FR03|  |    
-| FR04| Vaatimus? |  
-| FR05| Vaatimus? |  
-| FR06| Vaatimus? |  
-| FR07| Vaatimus? |  
-| FR08| Vaatimus? |  
+| FR01| Pitää pystyä kirjautumaan koulun tunnuksilla |   
+| FR02| Opinnäytetyön tilan on oltava näkyvissä joka vaiheessa |  
+| FR03| Pitää pystyä näkemään ketkä ovat arvioineet työn |    
+| FR04| Jonkun tiedon päivittyessä olennaisesti (esim. arviointi suoritettu) ilmoitetaan asianosaisille |  
+| FR05| Kirjautumisen epäonnistuessa annetaan varoitus esim. 5 kertaa ennenkuin "tili" lukitaan |  
+| FR06| On oltava kalenteri josta näkee milloin muutoksia on tehty |  
+| FR07| Palvelu on auki 06-24, loppu 6h on varattu käyttökatkoille ja päivityksille |  
+| FR08|  |  
 | FR09| Vaatimus? |  
 | FR10| Vaatimus? |  
 
@@ -87,15 +87,15 @@ FR = Functional Requirements
   
 | Id | Vaatimuksen kuvaus |  
 |:-:|:-:|  
-| NFR01| Kielenä suomi, englanti, ruotsi |  
+| NFR01|  |  
 | NFR02| Tietokannan pitää päivittyä reaaliaikaisesti |  
-| NFR03| Vaatimus? |  
-| NFR04| Vaatimus? |  
-| NFR05| Vaatimus? |  
-| NFSR01| Vaatimus? |  
-| NFSR02| Vaatimus? |  
-| NFPR01| Vaatimus? |  
-| NFPR02| Vaatimus? |  
+| NFR03| Kielenä suomi, englanti, ruotsi |  
+| NFR04|  |  
+| NFR05|  |  
+| NFSR01| Käyttäjien ei tule päästä käsiksi tietoihin jotka eivät heille kuulu |  
+| NFSR02| Käyttäjätilinä käytetään koulun opiskelijatunnusta, mutta pääsy opinnäytetyön arviointiohjelmaan pitää erikseen hakea Ohjaavan opettajan kautta |  
+| NFPR01| Palvelun pitää pystyä isännöimään 500 henkilöä samanaikaisesti |  
+| NFPR02|  |  
  
 NFR = Non-Functional Requirements  
 NFSR = Non-Functional Security Requirements  
