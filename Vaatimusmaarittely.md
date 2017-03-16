@@ -80,7 +80,7 @@ Minä itse, Ville Halminen
 | FR07| Palvelu on auki 06-24, loppu 6h on varattu käyttökatkoille ja päivityksille |  
 | FR08| Kun jokin osapuoli on suorittanut arvioinnin tai hylännyt sen, voi hän jättää kommentin työn yhteyteen |  
 | FR09| Opiskelija syöttää arvioijien tiedot, jotka arvioijat vahvistavat itse |  
-| FR10|  |  
+| FR10| Koulutusvastaavan pitää pystyä muokkaamaan ohjaajia |  
 
 FR = Functional Requirements  
   
@@ -105,7 +105,7 @@ NFPR = Non-Functional Performance Requirements
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+![](http://i.imgur.com/xDG5ncW.png)
 
 
 ## Palvelu MockUp-prototyyppi
