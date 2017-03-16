@@ -70,7 +70,7 @@ Minä itse, Ville Halminen
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 
-| Id | Vaatimuksen kuvaus | 
+| Id | Vaatimuksen kuvaus |  
 |:-:|:-:|:-:|:-:|  
 | FR01| Tietokannan pitää päivittyä reaaliaikaisesti |   
 | FR02| Palvelun pitää pystyä isännöimään vähintään 500:a henkilöä kerralla |  
