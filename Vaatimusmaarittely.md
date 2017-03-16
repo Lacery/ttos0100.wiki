@@ -34,6 +34,7 @@ Minä itse, Ville Halminen
 
 ## Asiakastarina
 
+Onni Opiskelija on aloittamassa opinnäytetyönsä tekoa ja hän pyytää Ohjaavalta opettajaltaan käyttäjätunnuksia opinnäytetyön arviointipalveluun. Pasi Parasopettaja antaa hänelle tunnukset palveluun ja Onni rekisteröityy sinne, määrittää itsellee arvioijat (Pasi Parasopettaja, Tuure Toistaitoinen) ja kirjaa heidän tietonsa omiksi arvioijikseen. Onni tekee työnsä valmiiksi Pasi Parasopettajan ja Matti Melkeinhyvän ohjauksella ja kun Pasi on sitä mieltä että Onnin työ on tarpeeksi hyvä arvioitavaksi, hän merkitsee palvelussa että Onnin työn voi nyt arvioida. Pasi arvioi työn itse, Onni tekee itsearvioinnin ja Tuure Toistaitoinen tekee vertaisarvioinnin, jonka jälkeen työ etenee koulutuslautakuntaan jossa työ arvioidaan lopullisesti.
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
