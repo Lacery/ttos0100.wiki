@@ -121,16 +121,11 @@ NFPR = Non-Functional Performance Requirements
 
 
 
-| Ominaisuus | Prioriteetti | Muuta |
-| :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
+| Ominaisuus | Kuvaus |
+| :-: | :-: |
+| Kirjautuminen | Palveluun kirjautumisen on toimittava määrätyllä tavalla |
+| Arvioinnin suorittaminen | Arviointi pitää jokaisen osapuolen kohdalta pystyä tekemään vain silloin kun on sen aika |
+| Työn lataaminen järjestelmään | Työ pitää pystyä lataamaan oikeassa muodossa(-issa) palveluun |
 
 
 ## Julkaisun suunnitelma
