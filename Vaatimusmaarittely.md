@@ -71,10 +71,10 @@ Minä itse, Ville Halminen
 
 
 | Id | Vaatimuksen kuvaus |  
-|:-:|:-:|:-:|:-:|  
-| FR01| Tietokannan pitää päivittyä reaaliaikaisesti |   
+|:-:|:-:|   
+| FR01|  |   
 | FR02| Palvelun pitää pystyä isännöimään vähintään 500:a henkilöä kerralla |  
-| FR03| Vaatimus? |    
+| FR03|  |    
 | FR04| Vaatimus? |  
 | FR05| Vaatimus? |  
 | FR06| Vaatimus? |  
@@ -85,17 +85,17 @@ Minä itse, Ville Halminen
 
 FR = Functional Requirements  
   
-| Id | Vaatimuksen kuvaus |  |  |
-|:-:|:-:|:-:|:-:|  
+| Id | Vaatimuksen kuvaus |  
+|:-:|:-:|  
 | NFR01| Kielenä suomi, englanti, ruotsi |  
-| NFR02| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| NFR03| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| NFR04| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| NFR05| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| NFSR01| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| NFSR02| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| NFPR01| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| NFPR02| Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| NFR02| Tietokannan pitää päivittyä reaaliaikaisesti |  
+| NFR03| Vaatimus? |  
+| NFR04| Vaatimus? |  
+| NFR05| Vaatimus? |  
+| NFSR01| Vaatimus? |  
+| NFSR02| Vaatimus? |  
+| NFPR01| Vaatimus? |  
+| NFPR02| Vaatimus? |  
  
 NFR = Non-Functional Requirements  
 NFSR = Non-Functional Security Requirements  
