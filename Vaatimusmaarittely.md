@@ -38,17 +38,17 @@ Minä itse, Ville Halminen
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-###Sidosryhmät
-####Opiskelijat, jotka tekevät opinnäytetyötä
+### Sidosryhmät
+#### Opiskelijat, jotka tekevät opinnäytetyötä
 [Onni Opiskelija](https://github.com/Lacery/ttos0100/wiki/Profiili-1)  
 [Tuure Toistaitoinen](https://github.com/Lacery/ttos0100/wiki/Profiili-2)
-####Ohjaava opettaja 1
+#### Ohjaava opettaja 1
 [Pasi Parasopettaja](https://github.com/Lacery/ttos0100/wiki/Profiili-3)
-####Ohjaava opettaja 2
+#### Ohjaava opettaja 2
 [Matti Melkeinhyvä](https://github.com/Lacery/ttos0100/wiki/Profiili-4)
-####Koulutusalavastaava
+#### Koulutusalavastaava
 [Karo Saharinen](https://github.com/Lacery/ttos0100/wiki/Profiili-5)
-####Vertaisopiskelija/vertaisarvioija
+#### Vertaisopiskelija/vertaisarvioija
 [Ville Vertaisarvioija](https://github.com/Lacery/ttos0100/wiki/Profiili-6)
 
 
