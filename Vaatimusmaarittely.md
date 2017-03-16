@@ -79,23 +79,23 @@ Minä itse, Ville Halminen
 | FR05| Kirjautumisen epäonnistuessa annetaan varoitus esim. 5 kertaa ennenkuin "tili" lukitaan |  
 | FR06| On oltava kalenteri josta näkee milloin muutoksia on tehty |  
 | FR07| Palvelu on auki 06-24, loppu 6h on varattu käyttökatkoille ja päivityksille |  
-| FR08|  |  
-| FR09| Vaatimus? |  
-| FR10| Vaatimus? |  
+| FR08| Kun jokin osapuoli on suorittanut arvioinnin tai hylännyt sen, voi hän jättää kommentin työn yhteyteen |  
+| FR09| Opiskelija syöttää arvioijien tiedot, jotka arvioijat vahvistavat itse |  
+| FR10|  |  
 
 FR = Functional Requirements  
   
 | Id | Vaatimuksen kuvaus |  
 |:-:|:-:|  
-| NFR01|  |  
+| NFR01| Käyttäjätilit poistuvat 12kk viimeisen kirjautumisen jälkeen |  
 | NFR02| Tietokannan pitää päivittyä reaaliaikaisesti |  
 | NFR03| Kielenä suomi, englanti, ruotsi |  
-| NFR04|  |  
-| NFR05|  |  
+| NFR04| Järjestelmä kirjaa käyttäjän ulos 30min idlauksen jälkeen |  
+| NFR05| Opiskelijan lähettäessä työn arvioitavaksi hän voi perua lähettämisen jos huomaa että muutoksille on vielä tarvetta |  
 | NFSR01| Käyttäjien ei tule päästä käsiksi tietoihin jotka eivät heille kuulu |  
-| NFSR02| Käyttäjätilinä käytetään koulun opiskelijatunnusta, mutta pääsy opinnäytetyön arviointiohjelmaan pitää erikseen hakea Ohjaavan opettajan kautta |  
+| NFSR02| Käyttäjätilinä käytetään koulun opiskelijatunnusta, mutta pääsy opinnäytetyön arviointiohjelmaan pitää erikseen hakea ohjaavan opettajan kautta |  
 | NFPR01| Palvelun pitää pystyä isännöimään 500 henkilöä samanaikaisesti |  
-| NFPR02|  |  
+| NFPR02| Palvelu isännöidään korkeakoulun verkossa (Esim LabraNet) |  
  
 NFR = Non-Functional Requirements  
 NFSR = Non-Functional Security Requirements  
