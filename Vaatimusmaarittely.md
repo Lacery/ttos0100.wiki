@@ -10,7 +10,7 @@
 * [Yleinen käyttötapaus](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
 * [Tuotteen yleisiä vaatimuksia ja rajoituksia](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#tuotteen-yleisi%C3%A4-vaatimuksia-ja-rajoituksia-general-requirements-and-restrictions)
 * [Palvelu MockUp](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#palvelu-mockup-prototyyppi)
-* [Viestiyhteyskaavio]()
+* [Viestiyhteyskaavio](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#viestiyhteyskaavio)
 * [Tärkeimmät ominaisuudet](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 
 ## Johdatus
@@ -55,7 +55,8 @@ Onni Opiskelija on aloittamassa opinnäytetyönsä tekoa ja hän pyytää Ohjaav
 
 
 
-![](http://i.imgur.com/6IOPWgS.png)
+![](http://i.imgur.com/6IOPWgS.png)  
+  
 
 ## Asiakaspolku (Customer Journey)
 
@@ -114,7 +115,8 @@ NFPR = Non-Functional Performance Requirements
 
 
 ![](http://i.imgur.com/iIKOiR5.png)
-[Palvelun Mockup](https://ninjamock.com/s/8Q9ZK)
+[Palvelun Mockup](https://ninjamock.com/s/8Q9ZK)  
+  
 
 ## Viestiyhteyskaavio  
 
