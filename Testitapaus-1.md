@@ -1,0 +1,44 @@
+### Testitapaus ID  : TCID1234
+
+  * Testitapauksen suunnittelija: Ville Halminen  
+  * Testitapauksen hyväksyjä: Ville Halminen  
+  * Luontipvm : 28.03.2017  
+
+### Päivityshistoria
+
+* versio 0.1 - 28.03.2017 - Ville Halminen - Tapaus luotu  
+
+### Testitapauksen kuvaus
+
+Testataan järjestelmään kirjautumista  
+
+### Lähde testille
+
+Käyttäjän tulee päästä kirjautumaan järjestelmään ennenkuin hän voi arvioida tai palauttaa työtä.  
+
+### Alkutilanne (Pre-state): 
+
+Käyttäjällä pitää olla tunnukset järjestelmään.  
+
+### Testiaskeleet (Test Steps)
+
+|Askel|Odotettu tulos|  
+|:-:|:-:|  
+|Siirrytään opinnäytetyön kirjautumissivulle| Sivu latautuu esille |  
+|Käyttäjä syöttää kirjautumistietonsa | Kenttiin tulee syötetyt tiedot |  
+|Lähetetään kirjautumistiedot | Tiedot lähtevät |  
+|Järjestelmä vertaa saatuja tietoja tietokantaan| Tiedot löytyvät tietokannasta|  
+
+ 
+ 
+### Huomioitava testin aikana
+
+* Huomio 1
+
+### Testin lopputilanne (End-State)
+
+
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
+
+* PASS: 
+* FAIL: 
