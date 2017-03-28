@@ -7,3 +7,7 @@ Opiskelija tai opettaja kirjautuu järjestelmään annettuilla tunnuksilla pää
 ## Ominaisuuteen liittyvä käyttötapaus
 
 * [Use case 1](https://github.com/Lacery/ttos0100/wiki/Use-case-1)
+
+## Mockup-kuva kirjautumisesta  
+
+![](http://i.imgur.com/iIKOiR5.png)
