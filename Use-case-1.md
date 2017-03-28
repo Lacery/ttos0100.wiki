@@ -43,17 +43,11 @@ Käyttäjä on syöttänyt tunnuksensa väärin liian monesti -> Järjestelmä l
 	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Käyttäjän kirjautumistiedot on varmistettu ja käyttäjä päästetään kirjautuneena järjestelmään.  
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys  
 
-Esim. Muutoksia tehdään n.100/päivässä
-
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+Kirjautumista käytettäneen vuodenajasta riippuen muutamasta kerrasta ehkä jopa satoihin kertoihin päivässä.  
 
 
 
