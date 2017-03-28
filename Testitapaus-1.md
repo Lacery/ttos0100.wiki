@@ -22,12 +22,12 @@ Käyttäjällä pitää olla tunnukset järjestelmään.
 
 ### Testiaskeleet (Test Steps)
 
-|Askel|Odotettu tulos|  
-|:-:|:-:|  
-|Siirrytään opinnäytetyön kirjautumissivulle| Sivu latautuu esille |  
-|Käyttäjä syöttää kirjautumistietonsa | Kenttiin tulee syötetyt tiedot |  
-|Lähetetään kirjautumistiedot | Tiedot lähtevät |  
-|Järjestelmä vertaa saatuja tietoja tietokantaan| Tiedot löytyvät tietokannasta|  
+|Askel|Mitä tehdään?|Odotettu tulos|  
+|:-:|:-:|:-:|  
+|Askel 1|Siirrytään opinnäytetyön kirjautumissivulle| Sivu latautuu esille |  
+|Askel 2|Käyttäjä syöttää kirjautumistietonsa | Kenttiin tulee syötetyt tiedot |  
+|Askel 3|Lähetetään kirjautumistiedot | Tiedot lähtevät |  
+|Askel 4|Järjestelmä vertaa saatuja tietoja tietokantaan| Tiedot löytyvät tietokannasta|  
 
  
  
