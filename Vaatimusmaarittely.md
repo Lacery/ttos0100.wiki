@@ -102,7 +102,7 @@ NFPR = Non-Functional Performance Requirements
 
 
 
-![](http://i.imgur.com/xDG5ncW.png)
+![](http://i.imgur.com/3kli8zU.png)
 
 
 ## Palvelu MockUp-prototyyppi
