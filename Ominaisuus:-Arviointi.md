@@ -11,3 +11,8 @@ Arvioija kirjautuu palveluun ja siirtyy päävalikosta arvioimaan arvioitavaa ty
 ## Mockup-kuva kirjautumisesta  
 
 ![](http://i.imgur.com/hIKPsXh.png)
+
+## Ominaisuuteen liittyvät vaatimukset  
+1. Pitää pystyä näkemään ketkä ovat arvioneet työn  
+2. Jonkun tiedon päivittyessä olennaisesti (esim. arviointi suoritettu) ilmoitetaan asianosaisille  
+3. Kun jokin osapuoli on suorittanut arvioinnin tai hylännyt sen, voi hän jättää kommentin työn yhteyteen  
