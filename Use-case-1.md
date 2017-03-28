@@ -8,16 +8,18 @@ Käyttäjä (opinnäytetyön tekijä, opettaja, vertaisarvioija..) kirjautuu pal
 
 
 
-###Laatija  
+### Laatija  
   * Ville Halminen  
   * 28.03.2017  
   * Käyttäjätietojen tarkistusprosessi  
 	
 ### Käyttäjäroolit  
 
-  * rooli 1	Opinnäytetyön tekijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	Ohjaava opettaja	Luku- ja kirjoitusoikeudet
-  * rooli 3	Koulun verkon admin	Kaikki oikeudet
+| Rooli | Oikeudet? |  
+|:-:|:-:|  
+|Opinnäytetyön tekijä| Luku- ja kirjoitusoikeudet |  
+|Ohjaava opettaja | Luku- ja kirjoitusoikeudet |  
+|Koulun verkon admin | Kaikki oikeudet |  
 
 ### Esitiedot/ehdot	
 
