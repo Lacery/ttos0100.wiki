@@ -10,6 +10,7 @@
 * [Yleinen käyttötapaus](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
 * [Tuotteen yleisiä vaatimuksia ja rajoituksia](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#tuotteen-yleisi%C3%A4-vaatimuksia-ja-rajoituksia-general-requirements-and-restrictions)
 * [Palvelu MockUp](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#palvelu-mockup-prototyyppi)
+* [Viestiyhteyskaavio]()
 * [Tärkeimmät ominaisuudet](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 
 ## Johdatus
@@ -114,6 +115,12 @@ NFPR = Non-Functional Performance Requirements
 
 ![](http://i.imgur.com/iIKOiR5.png)
 [Palvelun Mockup](https://ninjamock.com/s/8Q9ZK)
+
+## Viestiyhteyskaavio  
+
+![](http://i.imgur.com/JNVc0e8.png)
+
+
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
