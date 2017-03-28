@@ -7,7 +7,7 @@
 * [Sidosryhmät ja profiilikuvaukset](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
 * [Sidosryhmäkuva](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Asiakaspolku](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#asiakaspolku-customer-journey)
-* [Yleinen käyttötapaus]()
+* [Yleinen käyttötapaus](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
 * [Tuotteen yleisiä vaatimuksia ja rajoituksia](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#tuotteen-yleisi%C3%A4-vaatimuksia-ja-rajoituksia-general-requirements-and-restrictions)
 * [Palvelu MockUp](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
