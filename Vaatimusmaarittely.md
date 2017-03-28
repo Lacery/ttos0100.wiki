@@ -102,8 +102,10 @@ NFPR = Non-Functional Performance Requirements
 
 
 
-![](http://i.imgur.com/3kli8zU.png)
+![](http://i.imgur.com/3kli8zU.png)  
 
+[Use case 1: Kirjautuminen](https://github.com/Lacery/ttos0100/wiki/Use-case-1)  
+[Use case 2: Arviointi](https://github.com/Lacery/ttos0100/wiki/Use-case-2)  
 
 ## Palvelu MockUp-prototyyppi
 
