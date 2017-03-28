@@ -9,12 +9,8 @@
 * [Asiakaspolku](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus]()
 * [Tuotteen yleisiä vaatimuksia ja rajoituksia](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#tuotteen-yleisi%C3%A4-vaatimuksia-ja-rajoituksia-general-requirements-and-restrictions)
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Palvelu MockUp](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#palvelu-mockup-prototyyppi)
+* [Tärkeimmät ominaisuudet](https://github.com/Lacery/ttos0100/wiki/Vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 
 ## Johdatus
 
