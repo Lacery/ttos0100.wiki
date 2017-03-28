@@ -113,7 +113,7 @@ NFPR = Non-Functional Performance Requirements
 
 
 ![](http://i.imgur.com/iIKOiR5.png)
-https://ninjamock.com/s/8Q9ZK
+[Palvelun Mockup](https://ninjamock.com/s/8Q9ZK)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
